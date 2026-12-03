@@ -1,0 +1,56 @@
+command_id: 770.778.22BC09
+test_cases:
+- expected_values:
+    SPORTPHEV_HL_HIGH: 0
+    SPORTPHEV_HL_LOW: 0
+  response: |-
+    778100B62BC09362003
+    77821CF00000000AAAA
+- expected_values:
+    SPORTPHEV_HL_HIGH: 0
+    SPORTPHEV_HL_LOW: 1
+  response: |-
+    778100B62BC09362003
+    77821CF00000030AAAA
+- expected_values:
+    SPORTPHEV_HL_HIGH: 1
+    SPORTPHEV_HL_LOW: 0
+  response: |-
+    778100B62BC09362003
+    77821CF0000C000AAAA
+- expected_values:
+    SPORTPHEV_HL_HIGH: 1
+    SPORTPHEV_HL_LOW: 1
+  response: |-
+    778100B62BC09362003
+    77821CF0000C0C0AAAA
+- expected_values:
+    SPORTPHEV_HL_HIGH: 0
+    SPORTPHEV_HL_LOW: 0
+  response: |-
+    778100B62BC09362003
+    77821CF00040000AAAA
+- expected_values:
+    SPORTPHEV_HL_HIGH: 0
+    SPORTPHEV_HL_LOW: 1
+  response: |-
+    778100B62BC09362003
+    77821CF00040030AAAA
+- expected_values:
+    SPORTPHEV_HL_HIGH: 1
+    SPORTPHEV_HL_LOW: 0
+  response: |-
+    778100B62BC09362003
+    77821CF0004C000AAAA
+- expected_values:
+    SPORTPHEV_HL_HIGH: 1
+    SPORTPHEV_HL_LOW: 0.25
+  response: |-
+    778100B62BC09362003
+    77821CF0004C003AAAA
+- expected_values:
+    SPORTPHEV_HL_HIGH: 1
+    SPORTPHEV_HL_LOW: 1
+  response: |-
+    778100B62BC09362003
+    77821CF0004C0C0AAAA

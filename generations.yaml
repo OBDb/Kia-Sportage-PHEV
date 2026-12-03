@@ -1,0 +1,8 @@
+references:
+  - "https://en.wikipedia.org/wiki/Kia_Sportage"
+
+generations:
+  - name: "Fifth Generation (NQ5)"
+    start_year: 2022
+    end_year: null
+    description: "Plug-in hybrid version of the fifth-generation Sportage, on the N3 platform shared with the Hyundai Tucson Plug-in Hybrid. A 1.6 L Smartstream T-GDi engine with a six-speed automatic, an electric motor and a 13.8 kWh battery."
