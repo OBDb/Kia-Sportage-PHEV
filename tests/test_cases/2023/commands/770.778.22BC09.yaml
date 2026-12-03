@@ -1,0 +1,8 @@
+command_id: 770.778.22BC09
+test_cases:
+- expected_values:
+    SPORTPHEV_HL_HIGH: 1
+    SPORTPHEV_HL_LOW: 0
+  response: |-
+    778100B62BC0936A003
+    77821CF0004C000AAAA
